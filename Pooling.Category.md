@@ -5,14 +5,13 @@ Can be used in `Pooling.GetFromPool(GameObject, Vector3, Quaternion, Pooling.Cat
 **Note:** Categories are all marked as DontDestroyOnLoad.
 
 ```csharp
-    public GameObject prefab;
+public GameObject prefab;
 
-    private void Start()
-    {
-        // Instantiate prefab inside an object called Projectiles
-        Pooling.GetFromPool(prefab, Vector3.zero, Quaternion.identity, Pooling.Category.Projectiles);
-    }
-
+private void Start()
+{
+    // Instantiate prefab inside an object called Projectiles
+    Pooling.GetFromPool(prefab, Vector3.zero, Quaternion.identity, Pooling.Category.Projectiles);
+}
 ```
 
 Available Categories
