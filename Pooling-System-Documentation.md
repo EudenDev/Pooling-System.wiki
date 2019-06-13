@@ -1,5 +1,3 @@
-# Pooling System Documentation
-
 Documentation for the Pooling System:
 
 * Pooling : Static class with static methods.
