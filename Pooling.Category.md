@@ -1,3 +1,5 @@
+Description
+---------
 Used by ScenePools to define the name of a category.
 
 Can be used in `Pooling.GetFromPool(GameObject, Vector3, Quaternion, Pooling.Category)`
