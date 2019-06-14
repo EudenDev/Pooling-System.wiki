@@ -1,3 +1,5 @@
+Static method from [[Pooling]].
+
 Description
 ----------
 Collects the object to its pool then deactivates it, ready for next use. If it doesn't have a pool, it will be destroyed. A message in the console should confirm this.  
