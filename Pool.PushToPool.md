@@ -12,16 +12,16 @@ public override void PushToPool(Component obj, bool useCallback)
 
 Description
 ----------
-Send a gameobject back into its pool.
+Send a component back into its pool.
 
-NOTE : Only Components that came from this pool can be repooled.
-
+**NOTE** : Only Components that came from this pool can be repooled.
+On the example below if you try to pass another component that didn't come for that specific pool will result in an error.
 
 Usage
 ---------
 ```csharp
 public void Repool(MyScript script)
 {
-    myPool.PuhsToPool(script, true);
+    myPool.PushToPool(script, true);
 }
 ```
