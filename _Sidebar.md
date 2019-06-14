@@ -1,6 +1,7 @@
 Contents
 ----------
 [[Home]]
+[[IPoolable]]
 <details><summary>Components</summary>
 [[Pooling.PoolMember]]
 [[ParticleSystemPooling]]
