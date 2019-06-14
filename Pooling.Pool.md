@@ -1,7 +1,7 @@
+Public class from [[Pooling]]. Inherits from [[PoolBase]]
+
 Description
 ----------
-Inherits from [[PoolBase]]
-
 This is a generic class, and the core of the system. You can use this class to create your own managed pools.
 
 Usage
