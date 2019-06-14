@@ -1,3 +1,5 @@
+Static method from [[Pooling]].
+
 Method signature
 ---------
 ```csharp
@@ -59,5 +61,4 @@ void Start()
     GameObject obj = Pooling.GetFromPool(prefab, pos, rot, Pooling.Category.Projectiles);
 }
 ```
-
 
