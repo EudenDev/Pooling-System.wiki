@@ -42,7 +42,7 @@ Public Methods
 ---------
 |Returns|Name|Description|
 |---|---|---|
-|T:Component|PopFromPool|Sends an inactive or a new GameObject to the scene.|
-|void|PushToPool|Send a game object back into its pool. NOTE : Only Components that came from this pool can be repooled.|
-|void|PushToPoolLastest|Pushes back to pool the most recent object.|
-|void|PushToPoolAll|Repools all active objects.|
+|T:Component|[PopFromPool](Pool.PopfromPool)|Sends an inactive or a new GameObject to the scene.|
+|void|[PushToPool](Pool.PushToPool)|Send a game object back into its pool. NOTE : Only Components that came from this pool can be repooled.|
+|void|[PushToPoolLastest](Pool.PushToPoolLastest)|Pushes back to pool the most recent object.|
+|void|[PushToPoolAll](Pool.PushToPoolAll)|Repools all active objects.|
