@@ -1,3 +1,5 @@
+Public method from [[Pooling.Pool]].
+
 Method signature
 ---------
 ```csharp
@@ -5,7 +7,7 @@ public void PushToPoolLastest(bool useCallback)
 ```
 |Type|Argument|Description|
 |---|---|---|
-|boll|useCallback|Set to true< to call [[IPoolable.OnPoolUnSpawn]].|
+|boll|useCallback|Set to true to call [[IPoolable.OnPoolUnSpawn]].|
 
 Description
 ----------
