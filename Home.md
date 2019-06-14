@@ -2,16 +2,16 @@
 
 Documentation for the Pooling System:
 
-* Pooling : Static class with static methods.
-* Pool\<Component> : Core of the system, defines a pool of one type.
-* ScenePools : Static class. Puts game objects inside categories.
+* [Pooling](Pooling) : Static class with static methods.
+* [Pool\<Component>](GenericPool) : Core of the system, defines a pool of one type.
+* [ScenePools](ScenePools) : Static class. Puts game objects inside categories.
 * [Category _(Enum)_](Pooling.Category) : Categories available.
-* IPoolable _(Interface)_ : Interface to receive events on pool spawn and un spawn.
+* [IPoolable _(Interface)_](IPoolable) : Interface to receive events on pool spawn and un spawn.
 
 ### Components
-* Pooling.PoolMember : Component added on runtime.
-* ParticleSystemPooling : Handy component to send to pool particle systems.
-* SendToPoolTimer : Similar to a Destroy with delay.
+* [[Pooling.PoolMember]] : Component added on runtime.
+* [[ParticleSystemPooling]] : Handy component to send to pool particle systems.
+* [[SendToPoolTimer]] : Similar to a Destroy with delay.
 
 Wiki Changelog
 ----------
