@@ -1,3 +1,5 @@
+Public static class.
+
 Description
 ----------
 This is the entry point to the system.
