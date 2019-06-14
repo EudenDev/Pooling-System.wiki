@@ -21,3 +21,13 @@ Static Methods
 Public Enum
 ------------
 See [[Pooling.Category]]
+
+Private Static
+------------
+Additionally you can configure the log messages to show:
+```csharp
+// :: Console Log Settings
+public static readonly bool LOG_MESSAGE = true;
+public static readonly bool LOG_WARNINGS = true;
+public static readonly bool LOG_ERRORS = true;
+```
