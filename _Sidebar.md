@@ -4,6 +4,7 @@ Contents
 [[IPoolable]]  
 [[Pooling]]  
 <details><summary>Inside Pooling</summary>
+[[Pooling.Pool]]
 [[Pooling.Preload]]  
 [[Pooling.GetFromPool]]  
 [[Pooling.SendToPool]]  
