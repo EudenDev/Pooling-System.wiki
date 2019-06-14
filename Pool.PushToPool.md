@@ -1,3 +1,5 @@
+Public method from [[Pooling.Pool]].
+
 Method signature
 ---------
 ```csharp
