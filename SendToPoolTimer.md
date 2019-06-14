@@ -2,7 +2,7 @@
 
 Description
 ----------
-Calls <see cref="Pooling.SendToPool(GameObject)"/> after a set duration.
+Calls `Pooling.SendToPool(GameObject)` after a set duration.
 The duration is reset every new spawn.
 
 Properties
