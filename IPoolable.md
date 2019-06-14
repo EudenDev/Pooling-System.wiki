@@ -1,3 +1,5 @@
+Public interface.
+
 Description
 ----------
 Interface with events from the Pooling System, use this if you want to execute code at spawn/unspawn from the pool.
