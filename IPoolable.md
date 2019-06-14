@@ -28,5 +28,5 @@ Methods
 ---------
 |Returns|Name|Description|
 |---|---|---|
-|void|OnPoolSpawn|Called when the object is taken out from the pool.|
-|void|OnPoolUnSpawn|Called before the object needs to go back to the pool.|
+|void|[OnPoolSpawn](IPoolable.OnPoolSpawn)|Called when the object is taken out from the pool.|
+|void|[OnPoolUnSpawn](IPoolable.OnPoolUnSpawn)|Called before the object needs to go back to the pool.|
