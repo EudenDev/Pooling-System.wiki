@@ -3,8 +3,8 @@
 Documentation for the Pooling System:
 
 * [Pooling](Pooling) : Static class with static methods.
-* [Pool\<Component>](GenericPool) : Core of the system, defines a pool of one type.
-* [ScenePools](ScenePools) : Static class. Puts game objects inside categories.
+* [Pool\<Component>](Pooling.Pool) : Core of the system, defines a pool of one type.
+* [ScenePools](Pooling.ScenePools) : Static class. Puts game objects inside categories.
 * [Category _(Enum)_](Pooling.Category) : Categories available.
 * [IPoolable _(Interface)_](IPoolable) : Interface to receive events on pool spawn and un spawn.
 
