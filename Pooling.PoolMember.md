@@ -1,3 +1,5 @@
+Public class from [[Pooling]]. Inherits from MonoBehaviour.
+
 <p align=center>[[Images/PoolMember.png]]</p>
 
 Description
