@@ -15,7 +15,8 @@ Documentation for the Pooling System:
 
 Wiki Changelog
 ----------
-[jun2019] v0.0.1
+[jun2019] v0.1.0
 + More pages
+
 [jun2019] v0.0.1
 + Main page
