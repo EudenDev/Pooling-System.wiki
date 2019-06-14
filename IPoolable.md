@@ -4,7 +4,7 @@ Description
 ----------
 Interface with events from the Pooling System, use this if you want to execute code at spawn/unspawn from the pool.
 
-**NOTE:** IPoolable should be used by a MonoBehaviour and preferably be on the root of the prefab.
+**NOTE:** IPoolable should be used by a MonoBehaviour (or a child of) and preferably be on the root of the prefab.
 
 Usage
 ---------
