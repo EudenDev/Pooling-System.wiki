@@ -27,6 +27,8 @@ void Start()
 }
 ```
 
+<hr>
+
 Method signature
 ---------
 ```csharp
