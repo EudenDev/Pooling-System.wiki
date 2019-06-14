@@ -7,7 +7,7 @@ Contents
 [[Pooling.GetFromPool]]<br>
 [[Pooling.SendToPool]]<br>
 [[Pooling.Category]]<br>
-[[ScenePools]]<br>
+[[Pooling.ScenePools]]<br>
 </details>
 <details><summary>Generic Pool</summary>
 [[Pooling.Pool]]<br>
