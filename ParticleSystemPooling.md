@@ -3,6 +3,7 @@
 Description
 ----------
 Sends a Particle System to its pool after all particles have died.
+
 **NOTE:** This forces stop action to Callback on the particle system.
 
 The main use of Pooling in Unity are VFX, this component uses the Particle System callback function to send itself to the Pooling.
