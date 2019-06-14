@@ -11,8 +11,11 @@ Documentation for the Pooling System:
 ### Components
 * Pooling.PoolMember : Component added on runtime.
 * ParticleSystemPooling : Handy component to send to pool particle systems.
+* SendToPoolTimer : Similar to a Destroy with delay.
 
 Wiki Changelog
 ----------
+[jun2019] v0.0.1
++ More pages
 [jun2019] v0.0.1
 + Main page
