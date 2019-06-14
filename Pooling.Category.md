@@ -1,3 +1,5 @@
+Public enum from [[Pooling]].
+
 Description
 ---------
 Used by ScenePools to define the name of a category.
