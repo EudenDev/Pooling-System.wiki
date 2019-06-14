@@ -1,3 +1,4 @@
+<p align=center>[[Images/PSPooling.png]]</p>
 
 Description
 ----------
