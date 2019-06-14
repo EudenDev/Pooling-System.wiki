@@ -1,7 +1,6 @@
 Contents
 ----------
 [[Home]]  
-[[IPoolable]]  
 [[Pooling]]  
 <details><summary>Inside Pooling</summary>
 [[Pooling.Preload]]<br>
@@ -22,3 +21,4 @@ Contents
 [[ParticleSystemPooling]]<br>
 [[SendToPoolTimer]]<br>
 </details>
+[[IPoolable]]  
